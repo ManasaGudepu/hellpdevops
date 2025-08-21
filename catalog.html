@@ -1,0 +1,16 @@
+catalog = {
+    "001": {"name": "Pen", "price": 1.2},
+    "002": {"name": "Notebook", "price": 2.5},
+    "003": {"name": "Eraser", "price": 0.5}
+}
+
+def show_catalog():
+    for code, item in catalog.items():
+        print(f"{code}: {item['name']} - ${item['price']}")
+
+def add_item(code, name, price):
+    catalog[code] = {"name": name, "price": price}
+
+show_catalog()
+add_item("004", "Pencil", 0.8)
+show_catalog()
